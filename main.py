@@ -4,7 +4,7 @@ import hashlib
 app = Flask(__name__)
 
 VERIFICATION_TOKEN = "TrueNorthSingles-FFPriceSync-2025-abcdef0123456789abcdef01234567"
-ENDPOINT_URL = "https://<your-final-render-url>"  # You’ll update this after deploying
+ENDPOINT_URL = "https://ebay-deletion-endpoint-a9ho.onrender.com/"
 
 @app.route("/", methods=["GET", "POST"])
 def handle_ebay_notification():
